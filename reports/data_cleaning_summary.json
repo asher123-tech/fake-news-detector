@@ -1,0 +1,74 @@
+{
+  "welfake_dataset": "davanstrien/WELFake",
+  "liar_dataset": "tasksource/liar",
+  "cleaning_stats": {
+    "raw_rows": 72134,
+    "dropped_short": 1021,
+    "dropped_duplicates": 8585,
+    "clean_rows": 62528,
+    "real_count": 34616,
+    "fake_count": 27912
+  },
+  "splits": {
+    "train": 50022,
+    "val": 6253,
+    "test": 6253,
+    "liar_test": 1283
+  },
+  "tfidf_probe_before_cleaning": {
+    "accuracy": 0.9462,
+    "f1": 0.948,
+    "top_real_tokens": [
+      "reuters",
+      "said",
+      "breitbart",
+      "follow",
+      "york",
+      "twitter",
+      "thursday",
+      "2017",
+      "mr",
+      "tuesday"
+    ],
+    "top_fake_tokens": [
+      "image",
+      "featured",
+      "video",
+      "com",
+      "getty",
+      "hillary",
+      "october",
+      "read",
+      "breaking",
+      "2016"
+    ]
+  },
+  "tfidf_probe_after_cleaning": {
+    "accuracy": 0.9304,
+    "f1": 0.9222,
+    "top_real_tokens": [
+      "said",
+      "follow",
+      "twitter",
+      "thursday",
+      "friday",
+      "wednesday",
+      "tuesday",
+      "monday",
+      "mr",
+      "ms"
+    ],
+    "top_fake_tokens": [
+      "watch",
+      "hillary",
+      "october",
+      "just",
+      "november",
+      "breaking",
+      "2016",
+      "image",
+      "featured",
+      "today"
+    ]
+  }
+}

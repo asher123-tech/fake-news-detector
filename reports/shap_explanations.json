@@ -1,0 +1,1457 @@
+{
+  "model": "TF-IDF + LogReg",
+  "explanations": [
+    {
+      "y_true": "Real",
+      "y_pred": "Real",
+      "p_fake": 0.0003,
+      "correct": true,
+      "snippet": "On \u2018Brexit,\u2019 It\u2019s Divorce First, Trade Talks Later, E.U. Tells U.K.\n\nBRUSSELS \u2014 Britain must agree to pay its bills and to protect millions of Europeans living in Britain before reaching a new trading relationship with the European Union, Donald Tusk, the president of the Europea",
+      "top_fake_tokens": [
+        {
+          "token": "citizens",
+          "shap": 0.1552
+        },
+        {
+          "token": "october",
+          "shap": 0.1489
+        },
+        {
+          "token": "27",
+          "shap": 0.1126
+        },
+        {
+          "token": "article",
+          "shap": 0.07
+        },
+        {
+          "token": "hopefully",
+          "shap": 0.0626
+        },
+        {
+          "token": "member",
+          "shap": 0.0593
+        },
+        {
+          "token": "single",
+          "shap": 0.0558
+        },
+        {
+          "token": "insisted",
+          "shap": 0.0555
+        }
+      ],
+      "top_real_tokens": [
+        {
+          "token": "britain",
+          "shap": -0.3318
+        },
+        {
+          "token": "friday",
+          "shap": -0.3117
+        },
+        {
+          "token": "mr",
+          "shap": -0.3098
+        },
+        {
+          "token": "ms",
+          "shap": -0.2941
+        },
+        {
+          "token": "thursday",
+          "shap": -0.2391
+        },
+        {
+          "token": "european union",
+          "shap": -0.2348
+        },
+        {
+          "token": "talks",
+          "shap": -0.2223
+        },
+        {
+          "token": "wednesday",
+          "shap": -0.2165
+        }
+      ]
+    },
+    {
+      "y_true": "Real",
+      "y_pred": "Real",
+      "p_fake": 0.0004,
+      "correct": true,
+      "snippet": "Trump Says Nordstrom Treated His Daughter \u2018So Unfairly\u2019 Fireworks Before Final Vote on Jeff Sessions\n\n\u25a0 A vote on Jeff Sessions\u2019s nomination as attorney general is expected on Wednesday. \u25a0 A proposed Senate bill would require congressional approval to lift sanctions on Russia. \u25a0 ",
+      "top_fake_tokens": [
+        {
+          "token": "students",
+          "shap": 0.1045
+        },
+        {
+          "token": "trump",
+          "shap": 0.0925
+        },
+        {
+          "token": "according",
+          "shap": 0.0815
+        },
+        {
+          "token": "russia",
+          "shap": 0.0739
+        },
+        {
+          "token": "just",
+          "shap": 0.0673
+        },
+        {
+          "token": "president trump",
+          "shap": 0.0628
+        },
+        {
+          "token": "ivanka",
+          "shap": 0.059
+        },
+        {
+          "token": "republicans",
+          "shap": 0.0573
+        }
+      ],
+      "top_real_tokens": [
+        {
+          "token": "twitter",
+          "shap": -0.4367
+        },
+        {
+          "token": "mr",
+          "shap": -0.4277
+        },
+        {
+          "token": "wednesday",
+          "shap": -0.3579
+        },
+        {
+          "token": "ms",
+          "shap": -0.3206
+        },
+        {
+          "token": "tuesday",
+          "shap": -0.2087
+        },
+        {
+          "token": "confirmation",
+          "shap": -0.1617
+        },
+        {
+          "token": "senate",
+          "shap": -0.1554
+        },
+        {
+          "token": "nomination",
+          "shap": -0.155
+        }
+      ]
+    },
+    {
+      "y_true": "Real",
+      "y_pred": "Real",
+      "p_fake": 0.0004,
+      "correct": true,
+      "snippet": "Tillerson urges 'new approach' to North Korea, gives no details\n\nThe escalating threat from North Korea\u2019s nuclear program shows a clear need for a \u201cnew approach,\u201d U.S. Secretary of State Rex Tillerson said on Thursday, although he did not say what the Trump administration planned",
+      "top_fake_tokens": [
+        {
+          "token": "november",
+          "shap": 0.1306
+        },
+        {
+          "token": "anti",
+          "shap": 0.1141
+        },
+        {
+          "token": "regarding",
+          "shap": 0.104
+        },
+        {
+          "token": "radar",
+          "shap": 0.0695
+        },
+        {
+          "token": "prior",
+          "shap": 0.0607
+        },
+        {
+          "token": "daily",
+          "shap": 0.0583
+        },
+        {
+          "token": "trump",
+          "shap": 0.0578
+        },
+        {
+          "token": "surrounding",
+          "shap": 0.0573
+        }
+      ],
+      "top_real_tokens": [
+        {
+          "token": "president donald",
+          "shap": -0.2848
+        },
+        {
+          "token": "korea",
+          "shap": -0.2549
+        },
+        {
+          "token": "thursday",
+          "shap": -0.2547
+        },
+        {
+          "token": "north korea",
+          "shap": -0.2516
+        },
+        {
+          "token": "said",
+          "shap": -0.2367
+        },
+        {
+          "token": "approach",
+          "shap": -0.228
+        },
+        {
+          "token": "talks",
+          "shap": -0.1986
+        },
+        {
+          "token": "tillerson",
+          "shap": -0.1797
+        }
+      ]
+    },
+    {
+      "y_true": "Real",
+      "y_pred": "Real",
+      "p_fake": 0.0005,
+      "correct": true,
+      "snippet": "Trump says he will discuss Islamic State fight in two weeks\n\nU.S. President Donald Trump said on Monday that he planned to hold a news conference in two weeks to discuss the U.S.-led coalition\u2019s fight against the Islamic State militant group. Trump, speaking to reporters at the W",
+      "top_fake_tokens": [
+        {
+          "token": "trump",
+          "shap": 0.4536
+        },
+        {
+          "token": "news",
+          "shap": 0.2281
+        },
+        {
+          "token": "led coalition",
+          "shap": 0.1261
+        },
+        {
+          "token": "gave",
+          "shap": 0.0843
+        },
+        {
+          "token": "details",
+          "shap": 0.0738
+        },
+        {
+          "token": "discuss",
+          "shap": 0.0168
+        },
+        {
+          "token": "scheduled",
+          "shap": 0.0143
+        },
+        {
+          "token": "meeting",
+          "shap": 0.0119
+        }
+      ],
+      "top_real_tokens": [
+        {
+          "token": "president donald",
+          "shap": -1.2696
+        },
+        {
+          "token": "islamic state",
+          "shap": -0.9974
+        },
+        {
+          "token": "news conference",
+          "shap": -0.7999
+        },
+        {
+          "token": "monday",
+          "shap": -0.5818
+        },
+        {
+          "token": "said monday",
+          "shap": -0.5229
+        },
+        {
+          "token": "islamic",
+          "shap": -0.4699
+        },
+        {
+          "token": "reporters",
+          "shap": -0.3717
+        },
+        {
+          "token": "conference",
+          "shap": -0.3375
+        }
+      ]
+    },
+    {
+      "y_true": "Real",
+      "y_pred": "Real",
+      "p_fake": 0.0005,
+      "correct": true,
+      "snippet": "Catalan parliament defies Madrid pressure, works on independence declaration\n\nCatalan secessionists were working on Friday toward a unilateral declaration of independence from Spain that could be adopted next week in defiance of a court order and increased economic pressure from ",
+      "top_fake_tokens": [
+        {
+          "token": "breaking",
+          "shap": 0.1954
+        },
+        {
+          "token": "decided",
+          "shap": 0.1311
+        },
+        {
+          "token": "pro",
+          "shap": 0.1267
+        },
+        {
+          "token": "source",
+          "shap": 0.1257
+        },
+        {
+          "token": "huge",
+          "shap": 0.0845
+        },
+        {
+          "token": "shares",
+          "shap": 0.0638
+        },
+        {
+          "token": "scenario",
+          "shap": 0.0609
+        },
+        {
+          "token": "behalf",
+          "shap": 0.0566
+        }
+      ],
+      "top_real_tokens": [
+        {
+          "token": "friday",
+          "shap": -0.4558
+        },
+        {
+          "token": "catalan",
+          "shap": -0.3819
+        },
+        {
+          "token": "catalonia",
+          "shap": -0.3332
+        },
+        {
+          "token": "independence",
+          "shap": -0.2809
+        },
+        {
+          "token": "tuesday",
+          "shap": -0.2684
+        },
+        {
+          "token": "spain",
+          "shap": -0.2392
+        },
+        {
+          "token": "percent",
+          "shap": -0.2091
+        },
+        {
+          "token": "region",
+          "shap": -0.2069
+        }
+      ]
+    },
+    {
+      "y_true": "Fake",
+      "y_pred": "Fake",
+      "p_fake": 0.9999,
+      "correct": true,
+      "snippet": "Heseltine regrets not strangling mad bitch. More soon.\n\nMidfield Diamond Midfield Diamond 0 November 1, 2016 0 October 27, 2016 0",
+      "top_fake_tokens": [
+        {
+          "token": "2016",
+          "shap": 1.5192
+        },
+        {
+          "token": "november 2016",
+          "shap": 1.4009
+        },
+        {
+          "token": "october",
+          "shap": 1.2987
+        },
+        {
+          "token": "november",
+          "shap": 1.0562
+        },
+        {
+          "token": "27 2016",
+          "shap": 0.7641
+        },
+        {
+          "token": "october 27",
+          "shap": 0.7107
+        },
+        {
+          "token": "27",
+          "shap": 0.3651
+        },
+        {
+          "token": "bitch",
+          "shap": 0.1796
+        }
+      ],
+      "top_real_tokens": [
+        {
+          "token": "diamond",
+          "shap": -0.1033
+        },
+        {
+          "token": "regrets",
+          "shap": -0.0702
+        }
+      ]
+    },
+    {
+      "y_true": "Fake",
+      "y_pred": "Fake",
+      "p_fake": 0.9998,
+      "correct": true,
+      "snippet": "BOMBSHELL! FBI Reopens Investigation on Hillary Clinton\n\nBOMBSHELL! FBI Reopens Investigation on Hillary Clinton 10/28/2016 In today\u2019s video, Christopher Greene of AMTV explains somebody very powerful just pulled the rug from under Hillary Clinton. 10/27/2016 TRUTH REVOLT There\u2019s",
+      "top_fake_tokens": [
+        {
+          "token": "2016",
+          "shap": 1.1633
+        },
+        {
+          "token": "hillary",
+          "shap": 1.0795
+        },
+        {
+          "token": "27 2016",
+          "shap": 0.7115
+        },
+        {
+          "token": "bombshell",
+          "shap": 0.6543
+        },
+        {
+          "token": "fbi",
+          "shap": 0.5943
+        },
+        {
+          "token": "28 2016",
+          "shap": 0.3687
+        },
+        {
+          "token": "today",
+          "shap": 0.3557
+        },
+        {
+          "token": "27",
+          "shap": 0.3398
+        }
+      ],
+      "top_real_tokens": [
+        {
+          "token": "2016 election",
+          "shap": -0.1705
+        },
+        {
+          "token": "netflix",
+          "shap": -0.133
+        },
+        {
+          "token": "includes",
+          "shap": -0.1267
+        },
+        {
+          "token": "lot",
+          "shap": -0.1185
+        },
+        {
+          "token": "accusations",
+          "shap": -0.0887
+        },
+        {
+          "token": "head",
+          "shap": -0.0846
+        },
+        {
+          "token": "greene",
+          "shap": -0.0576
+        },
+        {
+          "token": "future",
+          "shap": -0.0455
+        }
+      ]
+    },
+    {
+      "y_true": "Fake",
+      "y_pred": "Fake",
+      "p_fake": 0.9998,
+      "correct": true,
+      "snippet": "Twitter Users Mock Hillary Clinton For Wishing Herself a Happy Birthday\n\n\u2014 Hillary Clinton (@HillaryClinton) October 26, 2016 As you might guess, it didn\u2019t take long for people to point out just how sad and strange the tweet was. There's regular narcissism, then there's wish-your",
+      "top_fake_tokens": [
+        {
+          "token": "october",
+          "shap": 0.9749
+        },
+        {
+          "token": "26 2016",
+          "shap": 0.6844
+        },
+        {
+          "token": "2016",
+          "shap": 0.6792
+        },
+        {
+          "token": "hillary",
+          "shap": 0.5417
+        },
+        {
+          "token": "october 26",
+          "shap": 0.5199
+        },
+        {
+          "token": "rt",
+          "shap": 0.3381
+        },
+        {
+          "token": "apparently",
+          "shap": 0.3118
+        },
+        {
+          "token": "just",
+          "shap": 0.3089
+        }
+      ],
+      "top_real_tokens": [
+        {
+          "token": "twitter",
+          "shap": -0.7778
+        },
+        {
+          "token": "hawkins",
+          "shap": -0.1524
+        },
+        {
+          "token": "ian",
+          "shap": -0.1262
+        },
+        {
+          "token": "users",
+          "shap": -0.1154
+        },
+        {
+          "token": "president",
+          "shap": -0.0864
+        },
+        {
+          "token": "did",
+          "shap": -0.0755
+        },
+        {
+          "token": "wish",
+          "shap": -0.0712
+        },
+        {
+          "token": "little",
+          "shap": -0.0606
+        }
+      ]
+    },
+    {
+      "y_true": "Fake",
+      "y_pred": "Fake",
+      "p_fake": 0.9998,
+      "correct": true,
+      "snippet": "BREAKING \u2013 Wikileaks Batch 19 Email Reveals Clinton Campaign Very Concerned About \u201cThe Black\u201d Vote\n\nBREAKING \u2013 Wikileaks Batch 19 Email Reveals Clinton Campaign Very Concerned About \u201cThe Black\u201d Vote by IWB \u00b7 October 27, 2016",
+      "top_fake_tokens": [
+        {
+          "token": "breaking",
+          "shap": 1.8524
+        },
+        {
+          "token": "october",
+          "shap": 0.8863
+        },
+        {
+          "token": "reveals",
+          "shap": 0.6388
+        },
+        {
+          "token": "2016",
+          "shap": 0.5856
+        },
+        {
+          "token": "27 2016",
+          "shap": 0.5304
+        },
+        {
+          "token": "october 27",
+          "shap": 0.4937
+        },
+        {
+          "token": "wikileaks",
+          "shap": 0.4881
+        },
+        {
+          "token": "black",
+          "shap": 0.3769
+        }
+      ],
+      "top_real_tokens": [
+        {
+          "token": "batch",
+          "shap": -0.1716
+        },
+        {
+          "token": "campaign",
+          "shap": -0.1638
+        }
+      ]
+    },
+    {
+      "y_true": "Fake",
+      "y_pred": "Fake",
+      "p_fake": 0.9998,
+      "correct": true,
+      "snippet": "FBI PANIC! Hillary LIES In First Press Conference While A LEAKED PHOTO From Her Airplane Reveals The Truth\n\nVideos Hillary Clinton FBI PANIC! Hillary LIES In First Press Conference While A LEAKED PHOTO From Her Airplane Reveals The Truth 0 comments Hillary is trying to present a ",
+      "top_fake_tokens": [
+        {
+          "token": "hillary",
+          "shap": 0.9024
+        },
+        {
+          "token": "photo",
+          "shap": 0.6557
+        },
+        {
+          "token": "fbi",
+          "shap": 0.5157
+        },
+        {
+          "token": "watch",
+          "shap": 0.3156
+        },
+        {
+          "token": "press",
+          "shap": 0.3036
+        },
+        {
+          "token": "october",
+          "shap": 0.3017
+        },
+        {
+          "token": "lies",
+          "shap": 0.2577
+        },
+        {
+          "token": "reveals",
+          "shap": 0.2417
+        }
+      ],
+      "top_real_tokens": [
+        {
+          "token": "conference",
+          "shap": -0.1714
+        },
+        {
+          "token": "statement",
+          "shap": -0.1593
+        },
+        {
+          "token": "emerge",
+          "shap": -0.0913
+        },
+        {
+          "token": "reported",
+          "shap": -0.0894
+        },
+        {
+          "token": "married",
+          "shap": -0.0811
+        },
+        {
+          "token": "opened",
+          "shap": -0.0794
+        },
+        {
+          "token": "partisan",
+          "shap": -0.0787
+        },
+        {
+          "token": "capitol hill",
+          "shap": -0.077
+        }
+      ]
+    },
+    {
+      "y_true": "Real",
+      "y_pred": "Fake",
+      "p_fake": 0.9677,
+      "correct": false,
+      "snippet": "Miracles Man: Metaxas Vs. Closed Minds And A Closed Universe\n\nLast Christmas, Christian apologist, Eric Metaxas published an article in the opinion section of the Wall Street Journal about a \u2018miracle\u2019, or perhaps I should say 'the miracle\u2019 -- the origin of the universe. That arti",
+      "top_fake_tokens": [
+        {
+          "token": "just",
+          "shap": 0.2549
+        },
+        {
+          "token": "article",
+          "shap": 0.2317
+        },
+        {
+          "token": "actually",
+          "shap": 0.1657
+        },
+        {
+          "token": "wonder",
+          "shap": 0.1537
+        },
+        {
+          "token": "world",
+          "shap": 0.1486
+        },
+        {
+          "token": "thanks",
+          "shap": 0.1376
+        },
+        {
+          "token": "hilarious",
+          "shap": 0.1262
+        },
+        {
+          "token": "know",
+          "shap": 0.1211
+        }
+      ],
+      "top_real_tokens": [
+        {
+          "token": "kind",
+          "shap": -0.1502
+        },
+        {
+          "token": "saying",
+          "shap": -0.1386
+        },
+        {
+          "token": "stories",
+          "shap": -0.1236
+        },
+        {
+          "token": "trailer",
+          "shap": -0.116
+        },
+        {
+          "token": "kinds",
+          "shap": -0.0981
+        },
+        {
+          "token": "television",
+          "shap": -0.0971
+        },
+        {
+          "token": "typically",
+          "shap": -0.0965
+        },
+        {
+          "token": "sense",
+          "shap": -0.0906
+        }
+      ]
+    },
+    {
+      "y_true": "Real",
+      "y_pred": "Fake",
+      "p_fake": 0.9482,
+      "correct": false,
+      "snippet": "Fitton: Judicial Watch Pursues James Comey Records\n\nThe swamp creatures in Washington who gamed the system to appoint a special prosecutor need to be held accountable. [Judicial Watch is focusing on James Comey, the former FBI director who spirited away government documents, then",
+      "top_fake_tokens": [
+        {
+          "token": "watch",
+          "shap": 0.7095
+        },
+        {
+          "token": "fbi",
+          "shap": 0.431
+        },
+        {
+          "token": "2016",
+          "shap": 0.2664
+        },
+        {
+          "token": "regarding",
+          "shap": 0.2383
+        },
+        {
+          "token": "president trump",
+          "shap": 0.2255
+        },
+        {
+          "token": "apparently",
+          "shap": 0.2007
+        },
+        {
+          "token": "mr comey",
+          "shap": 0.1971
+        },
+        {
+          "token": "16",
+          "shap": 0.1438
+        }
+      ],
+      "top_real_tokens": [
+        {
+          "token": "mr",
+          "shap": -0.4093
+        },
+        {
+          "token": "2017",
+          "shap": -0.189
+        },
+        {
+          "token": "judicial watch",
+          "shap": -0.1479
+        },
+        {
+          "token": "agency",
+          "shap": -0.1307
+        },
+        {
+          "token": "2016 presidential",
+          "shap": -0.1069
+        },
+        {
+          "token": "prosecutor",
+          "shap": -0.0977
+        },
+        {
+          "token": "president",
+          "shap": -0.0876
+        },
+        {
+          "token": "justice department",
+          "shap": -0.085
+        }
+      ]
+    },
+    {
+      "y_true": "Real",
+      "y_pred": "Fake",
+      "p_fake": 0.9437,
+      "correct": false,
+      "snippet": "Trump\u2019s campaign just got support from one of the Republican Party\u2019s biggest donors\n\nSheldon Adelson, the Las Vegas casino magnate and billionaire Republican donor, has made up his mind: He's supporting Donald Trump, and other Republicans need to fall in line. Adelson's endorseme",
+      "top_fake_tokens": [
+        {
+          "token": "trump",
+          "shap": 0.3485
+        },
+        {
+          "token": "november",
+          "shap": 0.3093
+        },
+        {
+          "token": "hillary",
+          "shap": 0.2468
+        },
+        {
+          "token": "republicans",
+          "shap": 0.1979
+        },
+        {
+          "token": "obama",
+          "shap": 0.1734
+        },
+        {
+          "token": "pro",
+          "shap": 0.1532
+        },
+        {
+          "token": "op",
+          "shap": 0.1513
+        },
+        {
+          "token": "president obama",
+          "shap": 0.1422
+        }
+      ],
+      "top_real_tokens": [
+        {
+          "token": "democrat hillary",
+          "shap": -0.2087
+        },
+        {
+          "token": "republican",
+          "shap": -0.1786
+        },
+        {
+          "token": "skeptical",
+          "shap": -0.1472
+        },
+        {
+          "token": "argument",
+          "shap": -0.1381
+        },
+        {
+          "token": "better",
+          "shap": -0.1353
+        },
+        {
+          "token": "president",
+          "shap": -0.1282
+        },
+        {
+          "token": "adelson",
+          "shap": -0.1168
+        },
+        {
+          "token": "senate",
+          "shap": -0.1118
+        }
+      ]
+    },
+    {
+      "y_true": "Real",
+      "y_pred": "Fake",
+      "p_fake": 0.9403,
+      "correct": false,
+      "snippet": "The big question about Hillary Clinton: What if the FBI is onto her?\n\nWhat if Hillary Clinton is in legal hot water and she knows it but won\u2019t admit it? What if she has decided to go on the offensive and make her case that she did nothing unlawful with her emails that contained s",
+      "top_fake_tokens": [
+        {
+          "token": "fbi",
+          "shap": 0.3661
+        },
+        {
+          "token": "non",
+          "shap": 0.354
+        },
+        {
+          "token": "hillary",
+          "shap": 0.2347
+        },
+        {
+          "token": "secret",
+          "shap": 0.2086
+        },
+        {
+          "token": "exposes",
+          "shap": 0.0992
+        },
+        {
+          "token": "multi",
+          "shap": 0.0939
+        },
+        {
+          "token": "currently",
+          "shap": 0.0911
+        },
+        {
+          "token": "know",
+          "shap": 0.0863
+        }
+      ],
+      "top_real_tokens": [
+        {
+          "token": "state",
+          "shap": -0.1324
+        },
+        {
+          "token": "news channel",
+          "shap": -0.1252
+        },
+        {
+          "token": "state secrets",
+          "shap": -0.117
+        },
+        {
+          "token": "senate",
+          "shap": -0.1066
+        },
+        {
+          "token": "secretary",
+          "shap": -0.0996
+        },
+        {
+          "token": "rice",
+          "shap": -0.0988
+        },
+        {
+          "token": "security",
+          "shap": -0.0849
+        },
+        {
+          "token": "senior",
+          "shap": -0.0667
+        }
+      ]
+    },
+    {
+      "y_true": "Real",
+      "y_pred": "Fake",
+      "p_fake": 0.9284,
+      "correct": false,
+      "snippet": "Fox News built a f**ked-up Frankenstein, dumb, angry and divorced from facts. Now Donald Trump will devour them\n\nDonald Trump is practically a mirror image of the Fox News psyche. Most of his speeches consist of repackaged stupidities plucked right out of the conservative mediasc",
+      "top_fake_tokens": [
+        {
+          "token": "fox",
+          "shap": 0.2945
+        },
+        {
+          "token": "watch",
+          "shap": 0.2828
+        },
+        {
+          "token": "gop",
+          "shap": 0.2686
+        },
+        {
+          "token": "today",
+          "shap": 0.2522
+        },
+        {
+          "token": "trump",
+          "shap": 0.2237
+        },
+        {
+          "token": "image",
+          "shap": 0.2139
+        },
+        {
+          "token": "news",
+          "shap": 0.1897
+        },
+        {
+          "token": "ridiculous",
+          "shap": 0.1564
+        }
+      ],
+      "top_real_tokens": [
+        {
+          "token": "conservatism",
+          "shap": -0.1999
+        },
+        {
+          "token": "conservative",
+          "shap": -0.1835
+        },
+        {
+          "token": "led",
+          "shap": -0.1414
+        },
+        {
+          "token": "kind",
+          "shap": -0.1378
+        },
+        {
+          "token": "brand",
+          "shap": -0.1352
+        },
+        {
+          "token": "sense",
+          "shap": -0.1295
+        },
+        {
+          "token": "political",
+          "shap": -0.1198
+        },
+        {
+          "token": "plays",
+          "shap": -0.0877
+        }
+      ]
+    },
+    {
+      "y_true": "Fake",
+      "y_pred": "Real",
+      "p_fake": 0.015,
+      "correct": false,
+      "snippet": "WOW! THE WASHINGTON POST Publishes #RealNews Story About President Trump : Under Trump\u2019s Leadership, Gains Against ISIS Have \u201cDramatically Accelerated\u201d\n\nThe Washington Post Nearly a third of territory reclaimed from the Islamic State in Iraq and Syria since 2014 has been won in t",
+      "top_fake_tokens": [
+        {
+          "token": "wow",
+          "shap": 0.2936
+        },
+        {
+          "token": "president trump",
+          "shap": 0.2734
+        },
+        {
+          "token": "mosul",
+          "shap": 0.2717
+        },
+        {
+          "token": "trump",
+          "shap": 0.2357
+        },
+        {
+          "token": "anti",
+          "shap": 0.2321
+        },
+        {
+          "token": "isis",
+          "shap": 0.1846
+        },
+        {
+          "token": "obama",
+          "shap": 0.1463
+        },
+        {
+          "token": "post",
+          "shap": 0.1297
+        }
+      ],
+      "top_real_tokens": [
+        {
+          "token": "islamic state",
+          "shap": -0.6849
+        },
+        {
+          "token": "said",
+          "shap": -0.4944
+        },
+        {
+          "token": "islamic",
+          "shap": -0.3217
+        },
+        {
+          "token": "percent",
+          "shap": -0.3198
+        },
+        {
+          "token": "friday",
+          "shap": -0.2769
+        },
+        {
+          "token": "cited",
+          "shap": -0.2697
+        },
+        {
+          "token": "said friday",
+          "shap": -0.2409
+        },
+        {
+          "token": "militants",
+          "shap": -0.2241
+        }
+      ]
+    },
+    {
+      "y_true": "Fake",
+      "y_pred": "Real",
+      "p_fake": 0.0314,
+      "correct": false,
+      "snippet": "Hillary Clinton enjoys solid lead in early voting: /Ipsos poll\n\nBy 5:51 pm Democratic nominee Hillary Clinton leads Republican Donald Trump by 15 percentage points among early voters surveyed in the past two weeks, according to the /Ipsos States of the Nation project. With 11 day",
+      "top_fake_tokens": [
+        {
+          "token": "hillary",
+          "shap": 0.3121
+        },
+        {
+          "token": "fbi",
+          "shap": 0.2063
+        },
+        {
+          "token": "according",
+          "shap": 0.1701
+        },
+        {
+          "token": "nation",
+          "shap": 0.1409
+        },
+        {
+          "token": "obama",
+          "shap": 0.1383
+        },
+        {
+          "token": "said",
+          "shap": 0.1208
+        },
+        {
+          "token": "voting",
+          "shap": 0.1189
+        },
+        {
+          "token": "trump",
+          "shap": 0.106
+        }
+      ],
+      "top_real_tokens": [
+        {
+          "token": "friday",
+          "shap": -0.3378
+        },
+        {
+          "token": "thursday",
+          "shap": -0.2614
+        },
+        {
+          "token": "republican donald",
+          "shap": -0.1997
+        },
+        {
+          "token": "ipsos",
+          "shap": -0.175
+        },
+        {
+          "token": "early",
+          "shap": -0.1657
+        },
+        {
+          "token": "percent",
+          "shap": -0.1629
+        },
+        {
+          "token": "percentage points",
+          "shap": -0.149
+        },
+        {
+          "token": "voters",
+          "shap": -0.1333
+        }
+      ]
+    },
+    {
+      "y_true": "Fake",
+      "y_pred": "Real",
+      "p_fake": 0.0336,
+      "correct": false,
+      "snippet": "OBAMA TAKES LEGALLY BINDING DRAFT TO UN SECURITY COUNCIL TO ENSURE NEXT PRESIDENT CAN\u2019T UNDO IRAN NUCLEAR DEAL\n\nOur current President must have staff working around the clock finding ways to circumvent Congress Last March, 47 Republicans led by Sen. Tom Cotton of Arkansas wrote a",
+      "top_fake_tokens": [
+        {
+          "token": "obama",
+          "shap": 0.2171
+        },
+        {
+          "token": "currently",
+          "shap": 0.1241
+        },
+        {
+          "token": "related",
+          "shap": 0.104
+        },
+        {
+          "token": "prior",
+          "shap": 0.0955
+        },
+        {
+          "token": "controversial",
+          "shap": 0.0903
+        },
+        {
+          "token": "huge",
+          "shap": 0.0765
+        },
+        {
+          "token": "voting",
+          "shap": 0.0731
+        },
+        {
+          "token": "clearly",
+          "shap": 0.0693
+        }
+      ],
+      "top_real_tokens": [
+        {
+          "token": "tuesday",
+          "shap": -0.1776
+        },
+        {
+          "token": "iran",
+          "shap": -0.1706
+        },
+        {
+          "token": "missile",
+          "shap": -0.133
+        },
+        {
+          "token": "compromise",
+          "shap": -0.1303
+        },
+        {
+          "token": "restrictions",
+          "shap": -0.1293
+        },
+        {
+          "token": "draft",
+          "shap": -0.1286
+        },
+        {
+          "token": "talks",
+          "shap": -0.1245
+        },
+        {
+          "token": "said statement",
+          "shap": -0.1224
+        }
+      ]
+    },
+    {
+      "y_true": "Fake",
+      "y_pred": "Real",
+      "p_fake": 0.0343,
+      "correct": false,
+      "snippet": "SENATE PASSES USA FREEDOM ACT\n\nMcConnell was shut down completely in this debate as all amendments he put forth were rejected including the McConnell-Burr Amendment.Congress approved sweeping changes Tuesday to surveillance laws enacted after the Sept. 11 attacks, eliminating the",
+      "top_fake_tokens": [
+        {
+          "token": "obama",
+          "shap": 0.3031
+        },
+        {
+          "token": "ap",
+          "shap": 0.2737
+        },
+        {
+          "token": "usa",
+          "shap": 0.2272
+        },
+        {
+          "token": "anti",
+          "shap": 0.1859
+        },
+        {
+          "token": "controversial",
+          "shap": 0.1474
+        },
+        {
+          "token": "fbi",
+          "shap": 0.1378
+        },
+        {
+          "token": "completely",
+          "shap": 0.1356
+        },
+        {
+          "token": "citizens",
+          "shap": 0.0955
+        }
+      ],
+      "top_real_tokens": [
+        {
+          "token": "tuesday",
+          "shap": -0.4297
+        },
+        {
+          "token": "senate",
+          "shap": -0.2734
+        },
+        {
+          "token": "agency",
+          "shap": -0.2384
+        },
+        {
+          "token": "said",
+          "shap": -0.2186
+        },
+        {
+          "token": "legislation",
+          "shap": -0.2184
+        },
+        {
+          "token": "said statement",
+          "shap": -0.2158
+        },
+        {
+          "token": "version",
+          "shap": -0.2006
+        },
+        {
+          "token": "sunday",
+          "shap": -0.1922
+        }
+      ]
+    },
+    {
+      "y_true": "Fake",
+      "y_pred": "Real",
+      "p_fake": 0.0344,
+      "correct": false,
+      "snippet": "Comment on A Colorado Ballot Measure Could Make it Nearly Impossible to Ban Fracking by lyle\n\nby Yves Smith By John Light, a reporter and digital producer for the Moyers team. His work has appeared at The Atlantic, Grist, Mother Jones, Salon, Slate, Vox and Al Jazeera, and has be",
+      "top_fake_tokens": [
+        {
+          "token": "anti",
+          "shap": 0.2656
+        },
+        {
+          "token": "pro",
+          "shap": 0.1339
+        },
+        {
+          "token": "watch",
+          "shap": 0.1082
+        },
+        {
+          "token": "amendment",
+          "shap": 0.1053
+        },
+        {
+          "token": "spokesperson",
+          "shap": 0.0975
+        },
+        {
+          "token": "september",
+          "shap": 0.0952
+        },
+        {
+          "token": "decided",
+          "shap": 0.0866
+        },
+        {
+          "token": "rep",
+          "shap": 0.085
+        }
+      ],
+      "top_real_tokens": [
+        {
+          "token": "follow twitter",
+          "shap": -0.1747
+        },
+        {
+          "token": "follow",
+          "shap": -0.1441
+        },
+        {
+          "token": "measure",
+          "shap": -0.1417
+        },
+        {
+          "token": "twitter",
+          "shap": -0.128
+        },
+        {
+          "token": "groups",
+          "shap": -0.126
+        },
+        {
+          "token": "tuesday",
+          "shap": -0.1148
+        },
+        {
+          "token": "editorial",
+          "shap": -0.104
+        },
+        {
+          "token": "compromise",
+          "shap": -0.0974
+        }
+      ]
+    }
+  ]
+}

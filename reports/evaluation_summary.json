@@ -1,0 +1,40 @@
+{
+  "TF-IDF + LogReg": {
+    "WELFake (In-Domain)": {
+      "accuracy": 0.9485,
+      "precision": 0.9392,
+      "recall": 0.9459,
+      "f1": 0.9425,
+      "roc_auc": 0.9883,
+      "brier_score": 0.0419,
+      "confusion_matrix": [
+        [
+          3291,
+          171
+        ],
+        [
+          151,
+          2640
+        ]
+      ]
+    },
+    "LIAR (Cross-Dataset)": {
+      "accuracy": 0.456,
+      "precision": 0.4353,
+      "recall": 0.8597,
+      "f1": 0.578,
+      "roc_auc": 0.5289,
+      "brier_score": 0.3479,
+      "confusion_matrix": [
+        [
+          107,
+          620
+        ],
+        [
+          78,
+          478
+        ]
+      ]
+    }
+  }
+}

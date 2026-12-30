@@ -1,0 +1,49 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# Jupyter / Colab
+.ipynb_checkpoints/
+
+# Model checkpoints & outputs
+checkpoints/
+models/
+outputs/
+results/
+*.pt
+*.pth
+*.bin
+*.safetensors
+
+# MLflow & experiment tracking
+mlruns/
+mlartifacts/
+mlflow.db
+wandb/
+
+# Data & Hugging Face caches
+data/*
+!data/.gitkeep
+*.csv
+*.tsv
+*.parquet
+*.arrow
+.cache/
+hf_cache/
+
+# OS & editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
