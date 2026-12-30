@@ -4,6 +4,61 @@ A modern transformer-based fake news classifier (`microsoft/deberta-v3-base` and
 
 > **Disclaimer:** This system classifies **linguistic and stylistic patterns** learned from its training corpus (`davanstrien/WELFake`). It is **not a fact-checker** and does not verify claims against external evidence or knowledge bases.
 
+## Architecture
+
+The project is structured as a modular, four-layer ML pipeline so data preparation, model training, honest evaluation, and API serving share one codebase (`fake_news/`) without duplicated preprocessing or metric logic.
+
+```mermaid
+flowchart LR
+    subgraph Data["1. Data & Leakage Hygiene"]
+        WF["davanstrien/WELFake\n(72,134 articles)"] --> CL["clean_text & dedup\n(fake_news/data.py)"]
+        LR["tasksource/liar\n(1,283 claims)"] --> CL
+        CL --> PQ["data/processed/\ntrain / val / test / liar_test"]
+    end
+
+    subgraph Train["2. Models & Experiment Tracking"]
+        PQ --> BL["Baselines\nMajority / TF-IDF+LogReg / Gemini"]
+        PQ --> DB["DeBERTa-v3-base\n(3 runs via Trainer)"]
+        PQ --> QW["Qwen2.5-1.5B\n(LoRA SEQ_CLS via PEFT)"]
+        DB --> ML["MLflow (./mlruns)"]
+        QW --> ML
+    end
+
+    subgraph Eval["3. Evaluation & Explainability"]
+        BL & DB & QW --> EV["scripts/evaluate.py\nAcc, F1, ROC-AUC, Calibration"]
+        BL & DB --> SH["scripts/explain_shap.py\nSHAP Token Highlights"]
+        EV --> FIG["reports/figures/\nCM, ROC, Calibration Plots"]
+    end
+
+    subgraph Serve["4. Serving & Release"]
+        CK["checkpoints/\n(deberta_best or tfidf_logreg)"] --> PR["FakeNewsPredictor\n(fake_news/predictor.py)"]
+        PR --> API["FastAPI (/health, /predict)\nfake_news/api.py"]
+        PR --> UI["Gradio Demo\nfake_news/ui.py"]
+        API --> DK["Dockerfile (port 8000)"]
+        CK --> HF["Hugging Face Hub\n(scripts/publish_hf.py)"]
+    end
+```
+
+### Architecture Layers & Design Choices
+
+1. **Shared Core Package (`fake_news/`):**
+   - [`config.py`](fake_news/config.py): Centralizes filesystem paths (`PATHS`), `RANDOM_SEED = 42`, and verified label mapping `LABEL_NAMES = {0: "Real", 1: "Fake"}`.
+   - [`data.py`](fake_news/data.py): Single source of truth for preprocessing (`clean_text`) used identically during training, evaluation, and live API/UI serving so inference applies the exact same giveaway stripping as training.
+   - [`metrics.py`](fake_news/metrics.py): Computes accuracy, precision, recall, F1, and ROC-AUC consistently across sklearn baselines, Hugging Face `Trainer`, and post-hoc evaluation.
+   - [`modeling.py`](fake_news/modeling.py): Shared HF dataset tokenization (`df_to_hf_dataset`), version-safe `Trainer` wrapper (`make_trainer` supporting `transformers` 4.x/5.x), and batched `predict_probabilities`.
+2. **Training & Experimentation (`scripts/` & `notebooks/train_colab.ipynb`):**
+   - **Data Hygiene (`prepare_data.py`):** Drops short bodies (`< 30` chars), removes duplicate bodies before splitting (`0` train/test overlap), strips wire datelines (`(Reuters)`, `(AP)`), publisher tags (`Breitbart`, `21WIRE`), `[VIDEO]` tags, photo credits, and URLs.
+   - **Baselines (`baselines.py`, `baseline_gemini.py`):** Benchmarks Majority Class, TF-IDF bigrams + Logistic Regression, and a rate-limited Gemini zero-shot classifier (`google-genai`) on a deterministic 200-sample slice (`test_200.parquet`).
+   - **DeBERTa-v3-base (`train_deberta.py`):** Sweeps sequence length (`256` vs. `512`), learning rate (`2e-5` vs. `3e-5`), and epochs (`2` vs. `3`) with `bf16`/`fp16` precision, logs every run to MLflow, and saves the best validation-F1 checkpoint to `checkpoints/deberta_best/`.
+   - **Qwen2.5-1.5B LoRA (`train_qwen_lora.py`, `compare_models.py`):** Attaches `peft` LoRA adapters (`TaskType.SEQ_CLS`, `r=16`, `q/k/v/o_proj`) with gradient checkpointing (`enable_input_require_grads()`) so it fits on a free 15–16 GB Colab T4 GPU, then compares F1, parameter count, disk footprint, and throughput (`samples/sec`) against DeBERTa.
+3. **Evaluation & Explainability (`evaluate.py`, `explain_shap.py`):**
+   - Evaluates every model both **in-domain** (`WELFake test`) and **out-of-domain** (`LIAR test`), computing Brier scores, calibration curves, ROC curves, and confusion matrices.
+   - Runs SHAP (`LinearExplainer` for TF-IDF; `shap.maskers.Text` Partition SHAP for DeBERTa) on 10 correct and 10 wrong test predictions to surface failure modes in [`reports/error_analysis.md`](reports/error_analysis.md).
+4. **Serving & Packaging (`predictor.py`, `api.py`, `ui.py`, `Dockerfile`, `tests/`):**
+   - `FakeNewsPredictor` automatically loads `checkpoints/deberta_best/` (or a `MODEL_PATH` / HF Hub repo ID) and falls back cleanly to `checkpoints/tfidf_logreg.joblib` locally when no GPU checkpoint is present.
+   - FastAPI (`POST /predict`) returns `label`, `confidence`, `p_fake`, `top_words` (exact `tfidf * coef` for linear models; leave-one-word-out occlusion for transformers), `model`, and a non-fact-checker `disclaimer`.
+   - Gradio (`fake_news/ui.py`) provides an interactive browser UI, and `Dockerfile` packages the FastAPI service on port `8000`.
+
 ## Project Structure
 
 ```text
